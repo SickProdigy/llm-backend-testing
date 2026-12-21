@@ -2,6 +2,12 @@
 
 We measure how quickly a single Tesla P100 16 GB can serve a coding agent. Each comparison changes one serving choice and records what the inference server actually did. The first tests use llama.cpp with Qwen3.6-27B IQ3_S at 65,536 tokens.
 
+## Hermes coding workflow
+
+Qwen4-35B-A3B IQ2_XXS completed a tested fork PR and a requested update in **9m 18s with built-in speculation** and **9m 29s with ordinary decoding**. The 11-second gap is small for a single attempt. Both used a 512-token reasoning budget. Reducing the budget sped up a short Python function and slowed down the full task.
+
+[See the PR comparison, long-context retrieval and reproduction steps](p100.md).
+
 ## December 21 results
 
 | Decision | Observed result |

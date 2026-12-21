@@ -1,0 +1,63 @@
+{
+  "model": "qwen4-iq2-xxs",
+  "build": "b13449-0e66caddc",
+  "context": 65536,
+  "generation": [
+    {
+      "seconds": 36.451,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 34242.74,
+      "prompt_per_token_ms": 1556.4881818181818,
+      "prompt_per_second": 0.6424719517188169,
+      "predicted_n": 128,
+      "predicted_ms": 2112.697,
+      "predicted_per_token_ms": 16.635409448818898,
+      "predicted_per_second": 60.11273741572975,
+      "draft_n": 109,
+      "draft_n_accepted": 99
+    },
+    {
+      "seconds": 2.494,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 268.394,
+      "prompt_per_token_ms": 12.199727272727273,
+      "prompt_per_second": 81.96904550772372,
+      "predicted_n": 128,
+      "predicted_ms": 1901.286,
+      "predicted_per_token_ms": 14.970755905511812,
+      "predicted_per_second": 66.79689431258632,
+      "draft_n": 109,
+      "draft_n_accepted": 99
+    },
+    {
+      "seconds": 2.369,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 273.335,
+      "prompt_per_token_ms": 12.424318181818181,
+      "prompt_per_second": 80.48731410174328,
+      "predicted_n": 128,
+      "predicted_ms": 1963.044,
+      "predicted_per_token_ms": 15.457039370078741,
+      "predicted_per_second": 64.69544238437855,
+      "draft_n": 109,
+      "draft_n_accepted": 99
+    }
+  ],
+  "coding": {
+    "seconds": 14.821,
+    "usage": {
+      "completion_tokens": 428,
+      "prompt_tokens": 64,
+      "total_tokens": 492,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer": "def unique(xs):\n    result = []\n    seen = []\n    for x in xs:\n        if x not in seen:\n            seen.append(x)\n            result.append(x)\n    return result",
+    "reasoning_chars": 1605
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "model": "qwen4-iq2-xxs",
+  "build": "b13449-0e66caddc",
+  "context": 65536,
+  "generation": [
+    {
+      "seconds": 39.599,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 35751.637,
+      "prompt_per_token_ms": 1625.0744090909093,
+      "prompt_per_second": 0.6153564380842197,
+      "predicted_n": 128,
+      "predicted_ms": 3727.883,
+      "predicted_per_token_ms": 29.353409448818898,
+      "predicted_per_second": 34.067592786576185
+    },
+    {
+      "seconds": 4.057,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 258.46,
+      "prompt_per_token_ms": 11.748181818181818,
+      "prompt_per_second": 85.11955428306122,
+      "predicted_n": 128,
+      "predicted_ms": 3687.616,
+      "predicted_per_token_ms": 29.036346456692915,
+      "predicted_per_second": 34.439594578177335
+    },
+    {
+      "seconds": 4.12,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 256.18,
+      "prompt_per_token_ms": 11.644545454545455,
+      "prompt_per_second": 85.87711765165119,
+      "predicted_n": 128,
+      "predicted_ms": 3716.705,
+      "predicted_per_token_ms": 29.265393700787403,
+      "predicted_per_second": 34.17005116090731
+    }
+  ],
+  "coding": {
+    "seconds": 3.558,
+    "usage": {
+      "completion_tokens": 94,
+      "prompt_tokens": 64,
+      "total_tokens": 158,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer": "def unique(xs):\n    \"\"\"Return a list of the first occurrences of each element in xs, in order.\n\n    Works with unhashable elements (e.g. nested lists) by falling back to\n    equality comparisons. The input sequence is not modified.\n    \"\"\"\n    result = []\n    for item in xs:\n        if not any(item == seen for seen in result):\n            result.append(item)\n    return result",
+    "reasoning_chars": 0
+  }
+}
