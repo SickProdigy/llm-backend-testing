@@ -1,0 +1,57 @@
+{
+  "model": "qwen4-q3-k-xl",
+  "build": "b13449-0e66caddc",
+  "context": 65536,
+  "generation": [
+    {
+      "seconds": 45.423,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 35818.855,
+      "prompt_per_token_ms": 1628.129772727273,
+      "prompt_per_second": 0.6142016544079926,
+      "predicted_n": 128,
+      "predicted_ms": 9310.141,
+      "predicted_per_token_ms": 73.3081968503937,
+      "predicted_per_second": 13.641039378458393
+    },
+    {
+      "seconds": 7.257,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 322.392,
+      "prompt_per_token_ms": 14.654181818181819,
+      "prompt_per_second": 68.23990669743665,
+      "predicted_n": 128,
+      "predicted_ms": 6827.071,
+      "predicted_per_token_ms": 53.75646456692913,
+      "predicted_per_second": 18.60241383164171
+    },
+    {
+      "seconds": 6.346,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 329.54,
+      "prompt_per_token_ms": 14.97909090909091,
+      "prompt_per_second": 66.75972567821812,
+      "predicted_n": 128,
+      "predicted_ms": 5930.552,
+      "predicted_per_token_ms": 46.697259842519685,
+      "predicted_per_second": 21.414532745012608
+    }
+  ],
+  "coding": {
+    "seconds": 31.857,
+    "usage": {
+      "completion_tokens": 633,
+      "prompt_tokens": 64,
+      "total_tokens": 697,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer": "def unique(xs):\n    \"\"\"Return the elements of xs with duplicates removed, keeping first occurrences in order.\"\"\"\n    result = []\n    seen_hashable = set()\n    seen_unhashable = []\n    for item in xs:\n        try:\n            hash(item)\n        except TypeError:\n            if not any(item == seen for seen in seen_unhashable):\n                seen_unhashable.append(item)\n                result.append(item)\n        else:\n            if item not in seen_hashable:\n                seen_hashable.add(item)\n                result.append(item)\n    return result",
+    "reasoning_chars": 2034
+  }
+}

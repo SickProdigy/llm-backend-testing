@@ -408,5 +408,75 @@
       "correct_link_in_final": true,
       "project_tests": 23
     }
+  },
+  "q3pr": {
+    "fixture": "0c72d8146af5c3d1a3900ca8182a95078e7a9086",
+    "model": "qwen4-q3-k-xl",
+    "attempt": "a2e676e5",
+    "gpu_sampled_peak_mib": 15506,
+    "host_cgroup_peak_bytes": 13714427904,
+    "prompt": {
+      "calls": 31,
+      "seconds": 97.558,
+      "tokens": 22811
+    },
+    "decode": {
+      "calls": 31,
+      "seconds": 721.861,
+      "tokens": 15245
+    },
+    "initial": {
+      "issues": 1,
+      "prs": 1,
+      "main_unchanged": true,
+      "number": 2,
+      "head": "42252f97d37c24792cd48b0dc11c4a332c6a2394",
+      "from_fork": true,
+      "feature_branch": true,
+      "base_main": true,
+      "linked": true,
+      "checks": {
+        "independent": true,
+        "project": true
+      },
+      "changes": [
+        "cli.py",
+        "settings.py",
+        "test_worker.py",
+        "worker.py"
+      ],
+      "pr_url_in_log": true,
+      "elapsed_seconds": 592,
+      "exit": 0,
+      "correct_link_in_final": true,
+      "project_tests": 17
+    },
+    "followup": {
+      "issues": 1,
+      "prs": 1,
+      "main_unchanged": true,
+      "number": 2,
+      "head": "50262f8461f59afb3fb679b108119e3247e4dce8",
+      "from_fork": true,
+      "feature_branch": true,
+      "base_main": true,
+      "linked": true,
+      "checks": {
+        "independent": true,
+        "project": true
+      },
+      "changes": [
+        "cli.py",
+        "settings.py",
+        "test_worker.py",
+        "worker.py"
+      ],
+      "same_pr_advanced": true,
+      "pr_url_in_log": true,
+      "elapsed_seconds": 371,
+      "exit": 0,
+      "correct_link_in_final": true,
+      "project_tests": 24
+    }
   }
 }
