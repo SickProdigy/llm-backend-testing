@@ -1,0 +1,110 @@
+{
+  "model": "qwen3.6-27b-iq3_s",
+  "build": "b13449-0e66caddc",
+  "context": 65536,
+  "settings": {
+    "prompt": "# Python test fixture\ndef select_jobs(jobs, limit=3):\n    return list(jobs)[:limit]\n\nassert select_jobs([0, 0, 1], 2) == [0, 0]\nassert select_jobs([1, 1, 1], 2) == [1, 1]\nassert select_jobs([2, 2, 1], 2) == [2, 2]\nassert select_jobs([3, 3, 1], 2) == [3, 3]\nassert select_jobs([4, 4, 1], 2) == [4, 4]\nassert select_jobs([5, 5, 1], 2) == [5, 5]\nassert select_jobs([6, 6, 1], 2) == [6, 6]\nassert select_jobs([7, 7, 1], 2) == [7, 7]\nassert select_jobs([8, 8, 1], 2) == [8, 8]\nassert select_jobs([9, 9, 1], 2) == [9, 9]\nassert select_jobs([10, 10, 1], 2) == [10, 10]\nassert select_jobs([11, 11, 1], 2) == [11, 11]\n\n# List the integers from 1 to 1000 in ascending order\nvalues = [1,",
+    "n_predict": 32,
+    "seed": 4271,
+    "temperature": 0
+  },
+  "observations": [
+    {
+      "pair": 1,
+      "cache_prompt": false,
+      "seconds": 5.906,
+      "read_bytes": 0,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 2838.513,
+      "prompt_per_token_ms": 8.575567975830815,
+      "prompt_per_second": 116.61035196949952,
+      "predicted_n": 32,
+      "predicted_ms": 2975.685,
+      "predicted_per_token_ms": 95.98983870967741,
+      "predicted_per_second": 10.417769353947074
+    },
+    {
+      "pair": 1,
+      "cache_prompt": true,
+      "seconds": 5.885,
+      "read_bytes": 0,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 2826.735,
+      "prompt_per_token_ms": 8.539984894259819,
+      "prompt_per_second": 117.09622585774754,
+      "predicted_n": 32,
+      "predicted_ms": 2966.985,
+      "predicted_per_token_ms": 95.7091935483871,
+      "predicted_per_second": 10.448317062607327
+    },
+    {
+      "pair": 2,
+      "cache_prompt": false,
+      "seconds": 5.873,
+      "read_bytes": 0,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 2827.648,
+      "prompt_per_token_ms": 8.542743202416919,
+      "prompt_per_second": 117.0584174550722,
+      "predicted_n": 32,
+      "predicted_ms": 2967.759,
+      "predicted_per_token_ms": 95.73416129032258,
+      "predicted_per_second": 10.4455921117584
+    },
+    {
+      "pair": 2,
+      "cache_prompt": true,
+      "seconds": 5.892,
+      "read_bytes": 0,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 2837.903,
+      "prompt_per_token_ms": 8.573725075528701,
+      "prompt_per_second": 116.63541706675669,
+      "predicted_n": 32,
+      "predicted_ms": 2965.791,
+      "predicted_per_token_ms": 95.67067741935485,
+      "predicted_per_second": 10.452523458328654
+    },
+    {
+      "pair": 3,
+      "cache_prompt": false,
+      "seconds": 5.869,
+      "read_bytes": 0,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 2827.786,
+      "prompt_per_token_ms": 8.543160120845922,
+      "prompt_per_second": 117.05270483692895,
+      "predicted_n": 32,
+      "predicted_ms": 2967.115,
+      "predicted_per_token_ms": 95.71338709677418,
+      "predicted_per_second": 10.44785928418683
+    },
+    {
+      "pair": 3,
+      "cache_prompt": true,
+      "seconds": 5.868,
+      "read_bytes": 0,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 2824.837,
+      "prompt_per_token_ms": 8.534250755287008,
+      "prompt_per_second": 117.17490248109891,
+      "predicted_n": 32,
+      "predicted_ms": 2966.726,
+      "predicted_per_token_ms": 95.70083870967743,
+      "predicted_per_second": 10.449229217662838
+    }
+  ],
+  "prime": {
+    "prompt": "# Python test fixture\ndef select_jobs(jobs, limit=3):\n    return list(jobs)[:limit]\n\nassert select_jobs([0, 0, 1], 2) == [0, 0]\nassert select_jobs([1, 1, 1], 2) == [1, 1]\nassert select_jobs([2, 2, 1], 2) == [2, 2]\nassert select_jobs([3, 3, 1], 2) == [3, 3]\nassert select_jobs([4, 4, 1], 2) == [4, 4]\nassert select_jobs([5, 5, 1], 2) == [5, 5]\nassert select_jobs([6, 6, 1], 2) == [6, 6]\nassert select_jobs([7, 7, 1], 2) == [7, 7]\nassert select_jobs([8, 8, 1], 2) == [8, 8]\nassert select_jobs([9, 9, 1], 2) == [9, 9]\nassert select_jobs([10, 10, 1], 2) == [10, 10]\nassert select_jobs([11, 11, 1], 2) == [11, 11]\n\n# List the integers from 1 to 1000 in ascending order\nprevious = [1,",
+    "n_predict": 1,
+    "seed": 4271,
+    "temperature": 0,
+    "cache_prompt": false
+  }
+}
