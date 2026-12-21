@@ -1,0 +1,57 @@
+{
+  "model": "qwen4-iq3-xxs",
+  "build": "b13449-0e66caddc",
+  "context": 65536,
+  "generation": [
+    {
+      "seconds": 34.191,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 28830.96,
+      "prompt_per_token_ms": 1310.4981818181818,
+      "prompt_per_second": 0.7630685901544728,
+      "predicted_n": 128,
+      "predicted_ms": 5260.622,
+      "predicted_per_token_ms": 41.42222047244095,
+      "predicted_per_second": 24.14163192109222
+    },
+    {
+      "seconds": 4.675,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 412.381,
+      "prompt_per_token_ms": 18.744590909090906,
+      "prompt_per_second": 53.34872363178711,
+      "predicted_n": 128,
+      "predicted_ms": 4172.091,
+      "predicted_per_token_ms": 32.85111023622048,
+      "predicted_per_second": 30.44037150675764
+    },
+    {
+      "seconds": 4.399,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 273.086,
+      "prompt_per_token_ms": 12.413,
+      "prompt_per_second": 80.5607024893257,
+      "predicted_n": 128,
+      "predicted_ms": 4054.36,
+      "predicted_per_token_ms": 31.924094488188977,
+      "predicted_per_second": 31.32430272595428
+    }
+  ],
+  "coding": {
+    "seconds": 24.323,
+    "usage": {
+      "completion_tokens": 603,
+      "prompt_tokens": 64,
+      "total_tokens": 667,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer": "def unique(xs):\n    result = []\n    seen = set()\n    unhashable = []\n    for x in xs:\n        try:\n            if x in seen:\n                continue\n            seen.add(x)\n        except TypeError:\n            if any(x == y for y in unhashable):\n                continue\n            unhashable.append(x)\n        result.append(x)\n    return result",
+    "reasoning_chars": 1903
+  }
+}
