@@ -1,0 +1,103 @@
+{
+  "model": "qwen4-iq2-xxs",
+  "build": "b13449-0e66caddc",
+  "context": 65536,
+  "settings": {
+    "prompt": "# Python test fixture\ndef select_jobs(jobs, limit=3):\n    return list(jobs)[:limit]\n\nassert select_jobs([0, 0, 1], 2) == [0, 0]\nassert select_jobs([1, 1, 1], 2) == [1, 1]\nassert select_jobs([2, 2, 1], 2) == [2, 2]\nassert select_jobs([3, 3, 1], 2) == [3, 3]\nassert select_jobs([4, 4, 1], 2) == [4, 4]\nassert select_jobs([5, 5, 1], 2) == [5, 5]\nassert select_jobs([6, 6, 1], 2) == [6, 6]\nassert select_jobs([7, 7, 1], 2) == [7, 7]\nassert select_jobs([8, 8, 1], 2) == [8, 8]\nassert select_jobs([9, 9, 1], 2) == [9, 9]\nassert select_jobs([10, 10, 1], 2) == [10, 10]\nassert select_jobs([11, 11, 1], 2) == [11, 11]\n\n# List the integers from 1 to 1000 in ascending order\nvalues = [1,",
+    "n_predict": 32,
+    "seed": 4271,
+    "temperature": 0
+  },
+  "observations": [
+    {
+      "pair": 1,
+      "cache_prompt": false,
+      "seconds": 37.23,
+      "read_bytes": 49750016,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 35767.473,
+      "prompt_per_token_ms": 108.05883081570997,
+      "prompt_per_second": 9.254218211054496,
+      "predicted_n": 32,
+      "predicted_ms": 1303.939,
+      "predicted_per_token_ms": 42.062548387096776,
+      "predicted_per_second": 23.774118267802404
+    },
+    {
+      "pair": 1,
+      "cache_prompt": true,
+      "seconds": 1.477,
+      "read_bytes": 53248,
+      "cache_n": 327,
+      "prompt_n": 4,
+      "prompt_ms": 135.473,
+      "prompt_per_token_ms": 33.86825,
+      "prompt_per_second": 29.526178648143908,
+      "predicted_n": 32,
+      "predicted_ms": 1271.223,
+      "predicted_per_token_ms": 41.00719354838709,
+      "predicted_per_second": 24.385965326303882
+    },
+    {
+      "pair": 2,
+      "cache_prompt": false,
+      "seconds": 2.403,
+      "read_bytes": 3518464,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 1072.854,
+      "prompt_per_token_ms": 3.2412507552870093,
+      "prompt_per_second": 308.5228745010971,
+      "predicted_n": 32,
+      "predicted_ms": 1248.914,
+      "predicted_per_token_ms": 40.28754838709678,
+      "predicted_per_second": 24.821564975650844
+    },
+    {
+      "pair": 2,
+      "cache_prompt": true,
+      "seconds": 1.932,
+      "read_bytes": 983040,
+      "cache_n": 327,
+      "prompt_n": 4,
+      "prompt_ms": 190.903,
+      "prompt_per_token_ms": 47.72575,
+      "prompt_per_second": 20.953049454434975,
+      "predicted_n": 32,
+      "predicted_ms": 1663.829,
+      "predicted_per_token_ms": 53.67190322580645,
+      "predicted_per_second": 18.63172237050803
+    },
+    {
+      "pair": 3,
+      "cache_prompt": false,
+      "seconds": 2.478,
+      "read_bytes": 20480,
+      "cache_n": 0,
+      "prompt_n": 331,
+      "prompt_ms": 1018.45,
+      "prompt_per_token_ms": 3.076888217522659,
+      "prompt_per_second": 325.00368206588445,
+      "predicted_n": 32,
+      "predicted_ms": 1303.314,
+      "predicted_per_token_ms": 42.0423870967742,
+      "predicted_per_second": 23.78551906908082
+    },
+    {
+      "pair": 3,
+      "cache_prompt": true,
+      "seconds": 1.464,
+      "read_bytes": 0,
+      "cache_n": 327,
+      "prompt_n": 4,
+      "prompt_ms": 99.017,
+      "prompt_per_token_ms": 24.75425,
+      "prompt_per_second": 40.39710352767707,
+      "predicted_n": 32,
+      "predicted_ms": 1287.397,
+      "predicted_per_token_ms": 41.52893548387097,
+      "predicted_per_second": 24.079596270614275
+    }
+  ]
+}

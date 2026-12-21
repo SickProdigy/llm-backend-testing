@@ -1,0 +1,56 @@
+{
+  "standard": {
+    "ready": {
+      "peak_bytes": 12511318016,
+      "swap_bytes": 0,
+      "anon_bytes": 1073270784,
+      "file_bytes": 8971055104,
+      "gpu_mib": 11576,
+      "model_device_reads_bytes": 14811684864
+    },
+    "end": {
+      "peak_bytes": 12511318016,
+      "swap_bytes": 0,
+      "anon_bytes": 1086279680,
+      "file_bytes": 8554725376,
+      "gpu_mib": 11652,
+      "model_device_reads_bytes": 14820384768
+    }
+  },
+  "cache": {
+    "ready": {
+      "peak_bytes": 6430818304,
+      "swap_bytes": 0,
+      "anon_bytes": 1075798016,
+      "file_bytes": 4846362624,
+      "gpu_mib": 8916,
+      "model_device_reads_bytes": 6713450496
+    },
+    "end": {
+      "peak_bytes": 8304787456,
+      "swap_bytes": 0,
+      "anon_bytes": 1079562240,
+      "file_bytes": 5794471936,
+      "gpu_mib": 8992,
+      "model_device_reads_bytes": 12068339712
+    }
+  },
+  "dio": {
+    "ready": {
+      "peak_bytes": 8649252864,
+      "swap_bytes": 0,
+      "anon_bytes": 1088696320,
+      "file_bytes": 7504826368,
+      "gpu_mib": 8932,
+      "model_device_reads_bytes": 11393867776
+    },
+    "end": {
+      "peak_bytes": 8710713344,
+      "swap_bytes": 0,
+      "anon_bytes": 1094488064,
+      "file_bytes": 7554535424,
+      "gpu_mib": 9006,
+      "model_device_reads_bytes": 11402768384
+    }
+  }
+}

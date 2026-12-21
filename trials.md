@@ -34,3 +34,31 @@ To repeat, serve the checked blob directly with llama.cpp on internal port 11430
 python3 matched.py llama.cpp llama-trial llama.json
 python3 matched.py ollama ollama-trial ollama.json
 ```
+
+## Qwen4 expert placement and SSD reads
+
+Each run started a fresh llama.cpp b13449 container on the same P100. The two Qwen4-35B-A3B UD-IQ2_XXS shards total about 22 GiB on a local SSD. A 16 GiB host memory reservation, 24 GiB limit and disabled container swap bounded each run. The host page cache stayed intact to protect other applications. Treat first-request comparisons as observations in run order, since earlier runs can warm the filesystem cache.
+
+Use the first shard as `-m` with the second in the same directory. The reference CUDA container used `GGML_CUDA_DISABLE_FUSION=1` and these common arguments.
+
+```sh
+--alias qwen4-iq2-xxs --jinja --port 11430 --parallel 1 --threads 6 --seed 4271 \
+--ctx-size 65536 --cache-type-k q4_0 --cache-type-v q4_0 --reasoning-budget 512 \
+--flash-attn on -ngl auto --fit on --fit-target 768 --fit-ctx 65536
+```
+
+Run `python3 bench.py --container NAME OUTPUT.json` once per configuration. Use automatic placement first. Then add `--n-cpu-moe 32 --moe-cache-mib 4096 --load-mode mmap`. Finally replace `mmap` with `dio`. The second configuration changes both expert placement and the cache budget, so the difference from automatic placement measures their combined effect. The last pair isolates the requested loading mode.
+
+The first full request includes any deferred initialization after readiness. Warm full times average the next two requests with prompt reuse disabled. Repeated times are medians across three repeats with 327 of 331 input tokens reused. Every request generated 32 tokens. GPU readings are device totals after the last request. Memory peaks include container file cache and cover startup through the last request.
+
+| Configuration | First full | Warm full | Repeat | GPU after | Peak container RAM | Model SSD reads through readiness | Model SSD reads after readiness |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Automatic](results/qwen4-standard.json) | 25.41 s | 1.68 s | 1.06 s | 11,652 MiB | 11.65 GiB | 13.79 GiB | 8.3 MiB |
+| [4 GiB expert cache, mmap](results/qwen4-cache.json) | 41.25 s | 2.31 s | 1.11 s | 8,992 MiB | 7.73 GiB | 6.25 GiB | 4.99 GiB |
+| [4 GiB expert cache, direct I/O](results/qwen4-dio.json) | 37.23 s | 2.44 s | 1.48 s | 9,006 MiB | 8.11 GiB | 10.61 GiB | 8.5 MiB |
+
+**Use automatic placement for speed on this model.** The mmap configuration freed 2,660 MiB of GPU memory at the cost of 0.63 s per warm full request. This makes it worth considering when VRAM limits context or model size. The engine disabled Flash Attention over K/V rows in all three runs. These trials measured configuration outcomes without per-expert cache hit counters.
+
+The mmap run had about 5 GiB of request-time reads, concentrated in the first request. Both GGUF descriptors had the direct I/O flag during the direct run. Recorded model-device reads after readiness were low in that run. The results show a larger-than-VRAM model running on the P100. They do not establish sustained SSD streaming per token or a speed advantage from direct I/O.
+
+[Resource snapshots](results/qwen4-resources.json) use the serving container's cgroup v2 counters at readiness and completion. Subtract the model SSD's `io.stat` rbytes at those two points for request-phase reads. Per-request JSON reports all devices. Record `memory.peak`, `memory.swap.current`, anonymous and file bytes from `memory.stat`, and GPU memory via `nvidia-smi`. Sampled container swap was zero. Host file cache can be shared between containers, so the peaks measure charges to each container. Run order, one launch per configuration, and the small prompt limit generalization to long agent sessions.
