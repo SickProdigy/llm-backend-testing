@@ -1,0 +1,41 @@
+{
+  "backend": "llama.cpp",
+  "samples": [
+    {
+      "index": 0,
+      "warmup": true,
+      "seconds": 1.636,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 81.497,
+      "output_sha256": "aed3d6f1f416f7b687bccda16a6df65759135f4b126e0bdabbfefc7f0aaa444b"
+    },
+    {
+      "index": 1,
+      "warmup": false,
+      "seconds": 0.951,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 81.691,
+      "output_sha256": "aed3d6f1f416f7b687bccda16a6df65759135f4b126e0bdabbfefc7f0aaa444b"
+    },
+    {
+      "index": 2,
+      "warmup": false,
+      "seconds": 0.955,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 82.06,
+      "output_sha256": "aed3d6f1f416f7b687bccda16a6df65759135f4b126e0bdabbfefc7f0aaa444b"
+    },
+    {
+      "index": 3,
+      "warmup": false,
+      "seconds": 0.954,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 81.579,
+      "output_sha256": "aed3d6f1f416f7b687bccda16a6df65759135f4b126e0bdabbfefc7f0aaa444b"
+    }
+  ]
+}

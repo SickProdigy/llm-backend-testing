@@ -1,0 +1,41 @@
+{
+  "backend": "ollama",
+  "samples": [
+    {
+      "index": 0,
+      "warmup": true,
+      "seconds": 6.976,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 59.591,
+      "output_sha256": "6ce545d4859d01b43091e61f8f0405a2995ed4df46cf361ebb4e5c901000687a"
+    },
+    {
+      "index": 1,
+      "warmup": false,
+      "seconds": 1.333,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 53.908,
+      "output_sha256": "9be8a63146f2d8eb6c22a000bf1d14ef26164086063bda765b49b57f22dc0b16"
+    },
+    {
+      "index": 2,
+      "warmup": false,
+      "seconds": 1.298,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 55.153,
+      "output_sha256": "9be8a63146f2d8eb6c22a000bf1d14ef26164086063bda765b49b57f22dc0b16"
+    },
+    {
+      "index": 3,
+      "warmup": false,
+      "seconds": 1.305,
+      "prompt_tokens": 19,
+      "generated": 64,
+      "tokens_per_second": 54.419,
+      "output_sha256": "9bd5c13cc236588cdde029637ac1c79139226f51505e94fd8235d22e2ed22895"
+    }
+  ]
+}
