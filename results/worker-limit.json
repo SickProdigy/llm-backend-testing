@@ -478,5 +478,69 @@
       "correct_link_in_final": true,
       "project_tests": 24
     }
+  },
+  "nextpr": {
+    "fixture": "0c72d8146af5c3d1a3900ca8182a95078e7a9086",
+    "model": "qwen3-next-80b",
+    "attempt": "b9317dfa",
+    "gpu_sampled_peak_mib": 9670,
+    "host_cgroup_peak_bytes": 12182052864,
+    "prompt": {
+      "calls": 0,
+      "seconds": 0.0,
+      "tokens": 0
+    },
+    "decode": {
+      "calls": 0,
+      "seconds": 0.0,
+      "tokens": 0
+    },
+    "initial": {
+      "issues": 0,
+      "prs": 0,
+      "main_unchanged": true,
+      "local_checks": {
+        "independent": false,
+        "project": true
+      },
+      "pr_url_in_log": false,
+      "elapsed_seconds": 284,
+      "exit": 137,
+      "correct_link_in_final": false,
+      "project_tests": 1
+    },
+    "operator_stop": "repeated model SSD reads during first prompt"
+  },
+  "nextresidentpr": {
+    "fixture": "0c72d8146af5c3d1a3900ca8182a95078e7a9086",
+    "model": "qwen3-next-80b",
+    "attempt": "042933ae",
+    "gpu_sampled_peak_mib": 14444,
+    "host_cgroup_peak_bytes": 20016914432,
+    "prompt": {
+      "calls": 8,
+      "seconds": 50.738,
+      "tokens": 8680
+    },
+    "decode": {
+      "calls": 8,
+      "seconds": 32.077,
+      "tokens": 706
+    },
+    "initial": {
+      "issues": 0,
+      "prs": 0,
+      "main_unchanged": true,
+      "local_checks": {
+        "independent": false,
+        "project": false
+      },
+      "pr_url_in_log": false,
+      "elapsed_seconds": 218,
+      "exit": 137,
+      "correct_link_in_final": false,
+      "project_tests": 1
+    },
+    "operator_stop": "host swap and memory pressure"
   }
 }

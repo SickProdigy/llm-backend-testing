@@ -6,7 +6,9 @@ We measure how quickly a single Tesla P100 16 GB can serve a coding agent. Each 
 
 Qwen4-35B-A3B IQ2_XXS completed a tested fork PR and a requested update in **9m 18s with built-in speculation** and **9m 29s with ordinary decoding**. The 11-second gap is small for a single attempt. Both used a 512-token reasoning budget. Reducing the budget sped up a short Python function and slowed down the full task.
 
-[See the PR comparison, long-context retrieval and reproduction steps](p100.md).
+All three Qwen4 quantizations passed the two-turn task with ordinary decoding. IQ2_XXS took 9m 29s, IQ3_XXS took 12m 47s and Q3_K_XL took 16m 03s. Qwen3-Next 80B passed the short Python check. The operator stopped the two 80B PR attempts for disk and memory pressure.
+
+[See the PR comparison, long-context retrieval, 80B trials and reproduction steps](p100.md).
 
 ## December 21 results
 
