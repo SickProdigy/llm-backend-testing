@@ -1,0 +1,74 @@
+{
+  "model": "qwen4-iq2-xxs",
+  "build": "b13449-0e66caddc",
+  "context": 98304,
+  "generation": [
+    {
+      "seconds": 36.082,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 32297.434,
+      "prompt_per_token_ms": 1468.0651818181818,
+      "prompt_per_second": 0.6811686649781528,
+      "predicted_n": 128,
+      "predicted_ms": 3695.938,
+      "predicted_per_token_ms": 29.10187401574803,
+      "predicted_per_second": 34.36204828111293
+    },
+    {
+      "seconds": 4.05,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 234.894,
+      "prompt_per_token_ms": 10.677,
+      "prompt_per_second": 93.65926758452748,
+      "predicted_n": 128,
+      "predicted_ms": 3699.346,
+      "predicted_per_token_ms": 29.128708661417324,
+      "predicted_per_second": 34.330392453152534
+    },
+    {
+      "seconds": 4.557,
+      "cache_n": 0,
+      "prompt_n": 22,
+      "prompt_ms": 236.991,
+      "prompt_per_token_ms": 10.772318181818182,
+      "prompt_per_second": 92.8305294293876,
+      "predicted_n": 128,
+      "predicted_ms": 4118.232,
+      "predicted_per_token_ms": 32.427023622047244,
+      "predicted_per_second": 30.838476317021478
+    }
+  ],
+  "coding": {
+    "seconds": 20.007,
+    "usage": {
+      "completion_tokens": 583,
+      "prompt_tokens": 64,
+      "total_tokens": 647,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer": "def unique(xs):\n    seen = set()\n    result = []\n    for x in xs:\n        try:\n            if x not in seen:\n                seen.add(x)\n                result.append(x)\n        except TypeError:\n            if x not in result:\n                result.append(x)\n    return result",
+    "reasoning_chars": 2148
+  },
+  "recall": {
+    "input_tokens": 97280,
+    "seconds": 356.898,
+    "text": " ZEBRA-7492\nThe CI job code for worker_limit",
+    "found": true,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 97280,
+      "prompt_ms": 355792.65,
+      "prompt_per_token_ms": 3.657407997532895,
+      "prompt_per_second": 273.4176774028356,
+      "predicted_n": 16,
+      "predicted_ms": 757.841,
+      "predicted_per_token_ms": 50.522733333333335,
+      "predicted_per_second": 19.793070050313986
+    }
+  }
+}

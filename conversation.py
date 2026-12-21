@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 
 
-def call(container, path, body=None):
+def call(container, path, body=None, *, timeout=180):
     command = [
         "docker",
         "exec",
@@ -16,7 +16,7 @@ def call(container, path, body=None):
         "curl",
         "-fsS",
         "--max-time",
-        "180",
+        str(timeout),
         "http://127.0.0.1:11430/" + path,
     ]
     if body:
