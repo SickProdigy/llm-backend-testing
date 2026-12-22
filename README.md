@@ -1,5 +1,7 @@
 # LLM backend testing
 
+[Milestone 2](p100.md#milestone-2) compares generation speed, token volume and memory over three revisions of one project.
+
 [Milestone 1 resource measurements](p100.md#milestone-1) cover two full seven-assignment runs, including a four-turn PR.
 
 We measure how quickly a single Tesla P100 16 GB can serve a coding agent. Each comparison changes one serving choice and records what the inference server actually did. The first tests use llama.cpp with Qwen3.6-27B IQ3_S at 65,536 tokens.
