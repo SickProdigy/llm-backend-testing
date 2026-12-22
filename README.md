@@ -51,3 +51,7 @@ The reference server ran build `b13449-0e66caddc`, Q4_0 K/V, six CPU threads, on
 ## Coding workflow
 
 The [harness trials](/sickprodigy/llm-harness-testing) measure delivery of an issue, fork PR and tested follow-up. See [agentic-testing-selfhosted](/sickprodigy/agentic-testing-selfhosted) for broader model comparisons. The backend trials above measure inference speed and resource use.
+
+## License
+
+This project's original code and documentation are available under the [MIT License](LICENSE). Third-party models, datasets and tools retain their own licenses.
