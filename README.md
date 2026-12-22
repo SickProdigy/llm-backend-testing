@@ -48,9 +48,12 @@ Wall time includes the Docker client and HTTP request. The server reports prompt
 
 The reference server ran build `b13449-0e66caddc`, Q4_0 K/V, six CPU threads, one slot, automatic GPU placement, a 768 MiB fit target and a 16 GiB host memory limit. The synthetic prompt uses raw completion with greedy sampling. Each JSON records the input, settings and individual timings.
 
-## Coding workflow
+## Choose a measurement
 
-The [harness trials](/sickprodigy/llm-harness-testing) measure delivery of an issue, fork PR and tested follow-up. See [agentic-testing-selfhosted](/sickprodigy/agentic-testing-selfhosted) for broader model comparisons. The backend trials above measure inference speed and resource use.
+- **Time to a verified PR.** Compare [verified PR times](p100.md#time-to-verified-pr) with the same harness and seed. The [harness trials](/SickProdigy/llm-harness-testing) compare agent behavior separately.
+- **Memory during inference.** Read [precision and memory](p100.md#precision-and-memory) alongside the [model results](/SickProdigy/agentic-testing-selfhosted). Container memory can include file cache. GPU memory and anonymous host RAM are separate measurements.
+- **Context capacity.** The [98K and 128K retrieval trials](p100.md#long-context-retrieval) checked recall near a full slot. The two-turn PR trials used 64K.
+- **Memory during training.** See [llm-training-testing](/SickProdigy/llm-training-testing) for adapter updates and checkpoint replay. A GGUF serving footprint alone cannot predict training memory.
 
 ## License
 
