@@ -2,7 +2,7 @@
 
 [Milestone 3](p100.md#milestone-3) compares repeated runs of one scanner repair, including both timings and memory peaks.
 
-[Milestone 2](p100.md#milestone-2) compares generation speed, token volume and memory over three revisions of one project.
+[Milestone 2](p100.md#milestone-2) compares generation speed, token volume and memory over three attempts per model on the same project.
 
 [Milestone 1 resource measurements](p100.md#milestone-1) cover two full seven-assignment runs, including a four-turn PR.
 
