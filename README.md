@@ -1,5 +1,7 @@
 # LLM backend testing
 
+[Glimmer GGUF compatibility](glimmer-gguf.md) compares the Strata bundle’s GSQ-RCO file with Unsloth UD in CPU-only llama.cpp. The tool comparison is incomplete.
+
 [Billing deadline and guidance repeats](p100.md#billing-deadline-and-guidance-repeats) record memory, speed and token volume across six attempts.
 
 [Milestone 3](p100.md#milestone-3) compares repeated runs of one scanner repair, including both timings and memory peaks.
